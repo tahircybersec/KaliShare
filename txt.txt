@@ -1,0 +1,9 @@
+Cybersecurity Learning Notes
+
+Day 1
+
+- Installed Kali Linux
+- Configured VirtualBox Shared Folder
+- Created GitHub Profile
+- Installed VS Code
+- Tested ping scanme.nmap.org
